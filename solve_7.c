@@ -10,8 +10,8 @@ int main() {
     
     int sum = 0;
     while(n > 0){
-        sum = sum + (n % 10);
-        n /= 10;
+        sum = sum + (n % 10);// n % 10 gives last digit
+        n /= 10; //removes the last digit
     }
     printf("%d\n", sum);
 
