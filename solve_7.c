@@ -14,6 +14,5 @@ int main() {
         n /= 10; //removes the last digit
     }
     printf("%d\n", sum);
-
     return 0;
 }
